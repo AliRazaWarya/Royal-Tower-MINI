@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Tower - Annual & Monthly Event Ledger</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              900: '#04170e',
+              800: '#072417',
+              700: '#0a3221',
+              600: '#0f4830',
+              500: '#146342',
+              border: '#1a543b'
+            },
+            gold: {
+              100: '#fbf3d5',
+              200: '#f6e4a2',
+              300: '#eed16f',
+              400: '#e5be42',
+              500: '#d4af37',
+              600: '#ba9427',
+              700: '#8e6d18'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            cinzel: ['"Cinzel"', 'serif'],
+            urdu: ['"Noto Nastaliq Urdu"', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #04170e;
+      color: #f3f4f6;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #fbf3d5 0%, #e5be42 50%, #ba9427 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #072417;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #1a543b;
+      border-radius: 4px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #d4af37;
+    }
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-only {
+        display: block !important;
+      }
+      .print-card {
+        border: 1px solid #ccc !important;
+        background: #ffffff !important;
+        color: #000000 !important;
+        box-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold-500 selection:text-brand-900 custom-scrollbar">
+
+  <!-- TOP HEADER SECTION -->
+  <header class="bg-gradient-to-b from-[#03130b] via-[#062417] to-[#082d1d] border-b border-[#164832] px-4 sm:px-6 lg:px-8 py-5 no-print shadow-xl relative">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-5">
+      
+      <!-- Brand & Title -->
+      <div class="text-center md:text-left">
+        <!-- Location Pill -->
+        <div class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full border border-gold-400/50 bg-gold-400/10 text-gold-300 text-xs font-bold tracking-wider uppercase mb-1.5 shadow-sm">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-gold-400"></i>
+          <span>NEAR DHQ MUZAFFARGARH</span>
+        </div>
+        
+        <!-- Main Title -->
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight flex items-center justify-center md:justify-start gap-2 text-white">
+          <span>Royal Tower</span>
+          <span class="text-2xl sm:text-3xl filter drop-shadow">👑</span>
+        </h1>
+        
+        <!-- Subtitle -->
+        <p class="text-xs sm:text-sm text-gold-200/80 font-medium mt-1 tracking-wide">
+          Annual & Monthly Event Ledger <span class="text-gold-400 mx-1">•</span> Lunch & Dinner Sessions <span class="text-gold-400 mx-1">•</span> Direct Client WhatsApp Receipts
+        </p>
+      </div>
+
+      <!-- Right Side: Contact Box & Fast Actions -->
+      <div class="flex flex-col sm:flex-row items-center gap-3">
+        <!-- Contact Card matching exact visual design -->
+        <div class="border border-gold-400/60 bg-[#052115]/90 px-4 py-2.5 rounded-2xl shadow-lg text-center md:text-right backdrop-blur-sm">
+          <div class="text-gold-300 font-bold text-sm sm:text-[15px] flex items-center justify-center md:justify-end gap-1.5">
+            <i data-lucide="award" class="w-4 h-4 text-gold-400"></i>
+            <span>Engr Fiaz Hussain Warya</span>
+            <span class="text-gold-400">•</span>
+            <a href="tel:03003498335" class="hover:text-white transition tracking-wider">03003498335</a>
+          </div>
+          <div class="text-emerald-300 font-medium text-xs sm:text-[13px] mt-0.5 flex items-center justify-center md:justify-end gap-1.5">
+            <i data-lucide="user-check" class="w-3.5 h-3.5 text-emerald-400"></i>
+            <span>Manager Ali Raza Warya</span>
+            <span class="text-emerald-400">•</span>
+            <a href="tel:03276555319" class="hover:text-white transition tracking-wider">03276555319</a>
+          </div>
+          <div class="text-emerald-300 font-medium text-xs sm:text-[13px] mt-0.5 flex items-center justify-center md:justify-end gap-1.5">
+            <i data-lucide="user-check" class="w-3.5 h-3.5 text-emerald-400"></i>
+            <span>Manager Aun Raza Warya</span>
+            <span class="text-emerald-400">•</span>
+            <a href="tel:03048721200" class="hover:text-white transition tracking-wider">03048721200</a>
+          </div>
+        </div>
+
+        <!-- Add Booking Button -->
+        <button onclick="openBookingModal()" class="flex items-center gap-2 bg-gradient-to-r from-gold-500 to-gold-400 hover:from-gold-400 hover:to-gold-300 text-brand-900 font-bold px-4 py-2.5 rounded-xl shadow-lg hover:shadow-gold-500/20 active:scale-95 transition">
+          <i data-lucide="plus-circle" class="w-5 h-5"></i>
+          <span>New Booking</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MAIN NAVIGATION TABS -->
+    <div class="max-w-7xl mx-auto mt-6 flex items-center gap-3">
+      <button id="tab-schedule-btn" onclick="switchTab('schedule')" class="flex items-center gap-2 px-5 py-2 rounded-xl font-bold text-sm shadow-md transition bg-gradient-to-r from-gold-400 to-gold-500 text-brand-900">
+        <i data-lucide="calendar" class="w-4 h-4"></i>
+        <span>Schedule Sheet</span>
+      </button>
+      <button id="tab-clients-btn" onclick="switchTab('clients')" class="flex items-center gap-2 px-5 py-2 rounded-xl font-medium text-sm transition text-gray-300 hover:text-white hover:bg-brand-700/60">
+        <i data-lucide="users" class="w-4 h-4"></i>
+        <span>Client Contacts & Receipts</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN BODY CONTAINER -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 no-print">
+
+    <!-- ============================================== -->
+    <!-- TAB 1: SCHEDULE SHEET (LEDGER & CALENDAR)       -->
+    <!-- ============================================== -->
+    <div id="tab-schedule-view" class="space-y-6">
+      
+      <!-- Top Controls & Quick Stats -->
+      <div class="bg-brand-800/80 border border-brand-border rounded-2xl p-4 sm:p-5 shadow-lg flex flex-col lg:flex-row items-center justify-between gap-4">
+        
+        <!-- Month / Year Selector -->
+        <div class="flex items-center gap-3">
+          <button onclick="prevMonth()" class="p-2 rounded-lg bg-brand-700 hover:bg-brand-600 text-gold-300 hover:text-white transition">
+            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+          </button>
+          
+          <div class="text-center min-w-[190px]">
+            <h2 id="current-month-display" class="text-xl sm:text-2xl font-black text-white tracking-wide">
+              November 2026
+            </h2>
+            <span id="current-month-urdu" class="text-xs text-gold-300/80 font-urdu block">
+              نومبر ۲۰۲۶
+            </span>
+          </div>
+
+          <button onclick="nextMonth()" class="p-2 rounded-lg bg-brand-700 hover:bg-brand-600 text-gold-300 hover:text-white transition">
+            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+          </button>
+
+          <button onclick="goToCurrentMonth()" class="text-xs px-2.5 py-1.5 rounded-lg bg-brand-700/80 text-gray-300 hover:text-white hover:bg-brand-600 ml-2 transition">
+            Today
+          </button>
+        </div>
+
+        <!-- Filter Slots: All, Lunch Only, Dinner Only -->
+        <div class="flex items-center bg-brand-900/80 p-1 rounded-xl border border-brand-border">
+          <button onclick="setSessionFilter('all')" id="filter-all-btn" class="px-3 py-1 rounded-lg text-xs font-semibold bg-gold-500 text-brand-900 transition">
+            All Sessions
+          </button>
+          <button onclick="setSessionFilter('Lunch')" id="filter-lunch-btn" class="px-3 py-1 rounded-lg text-xs font-medium text-gray-300 hover:text-white transition flex items-center gap-1">
+            <span>☀️</span> Lunch
+          </button>
+          <button onclick="setSessionFilter('Dinner')" id="filter-dinner-btn" class="px-3 py-1 rounded-lg text-xs font-medium text-gray-300 hover:text-white transition flex items-center gap-1">
+            <span>🌙</span> Dinner
+          </button>
+        </div>
+
+        <!-- Quick Summary Counters -->
+        <div class="grid grid-cols-3 gap-2 w-full lg:w-auto text-center">
+          <div class="bg-brand-900/60 border border-brand-border px-3 py-2 rounded-xl">
+            <span class="text-[10px] uppercase tracking-wider text-gray-400 block">Total Events</span>
+            <span id="stat-total-events" class="text-lg font-black text-gold-400">0</span>
+          </div>
+          <div class="bg-brand-900/60 border border-brand-border px-3 py-2 rounded-xl">
+            <span class="text-[10px] uppercase tracking-wider text-gray-400 block">Booked Slots</span>
+            <span id="stat-booked-slots" class="text-lg font-black text-emerald-400">0</span>
+          </div>
+          <div class="bg-brand-900/60 border border-brand-border px-3 py-2 rounded-xl">
+            <span class="text-[10px] uppercase tracking-wider text-gray-400 block">Open Slots</span>
+            <span id="stat-open-slots" class="text-lg font-black text-cyan-400">0</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CALENDAR / SCHEDULE GRID -->
+      <div class="bg-brand-800/60 border border-brand-border rounded-2xl p-4 sm:p-5 shadow-xl">
+        <!-- Weekday Headers -->
+        <div class="grid grid-cols-7 gap-2 mb-2 text-center text-xs font-bold uppercase tracking-wider text-gold-300/80">
+          <div class="py-1">Sun <span class="hidden sm:inline">اتوار</span></div>
+          <div class="py-1">Mon <span class="hidden sm:inline">پیر</span></div>
+          <div class="py-1">Tue <span class="hidden sm:inline">منگل</span></div>
+          <div class="py-1">Wed <span class="hidden sm:inline">بدھ</span></div>
+          <div class="py-1">Thu <span class="hidden sm:inline">جمعرات</span></div>
+          <div class="py-1 text-gold-400">Fri <span class="hidden sm:inline">جمعہ</span></div>
+          <div class="py-1 text-gold-400">Sat <span class="hidden sm:inline">ہفتہ</span></div>
+        </div>
+
+        <!-- Days Container (Populated by JS) -->
+        <div id="calendar-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-2">
+          <!-- Calendar Day Tiles Injected Here -->
+        </div>
+      </div>
+
+      <!-- LEGEND BAR -->
+      <div class="flex flex-wrap items-center justify-between gap-4 text-xs bg-brand-800/40 border border-brand-border/60 px-4 py-3 rounded-xl text-gray-300">
+        <div class="flex items-center gap-4 flex-wrap">
+          <span class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-full bg-emerald-500/20 border border-emerald-400"></span>
+            <span>Available (Free)</span>
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-full bg-red-500/30 border border-red-500"></span>
+            <span>Confirmed Booked</span>
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-full bg-amber-500/30 border border-amber-500"></span>
+            <span>Tentative / Hold</span>
+          </span>
+        </div>
+        <div class="text-gold-300/80">
+          💡 Click any session slot (Lunch/Dinner) on a date to book or manage details.
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ============================================== -->
+    <!-- TAB 2: CLIENT CONTACTS & RECEIPTS              -->
+    <!-- ============================================== -->
+    <div id="tab-clients-view" class="space-y-6 hidden">
+      
+      <!-- Search & Filter Controls -->
+      <div class="bg-brand-800/80 border border-brand-border rounded-2xl p-4 sm:p-5 shadow-lg flex flex-col md:flex-row items-center justify-between gap-4">
+        
+        <!-- Search input -->
+        <div class="relative w-full md:w-96">
+          <i data-lucide="search" class="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+          <input 
+            type="text" 
+            id="client-search-input" 
+            oninput="renderClientsTable()" 
+            placeholder="Search by client name, phone (0300...), event..." 
+            class="w-full bg-brand-900/90 border border-brand-border rounded-xl pl-10 pr-4 py-2 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-gold-400 transition"
+          >
+        </div>
+
+        <!-- Filter Status & Export -->
+        <div class="flex items-center gap-3 w-full md:w-auto justify-between md:justify-end">
+          <select id="client-status-filter" onchange="renderClientsTable()" class="bg-brand-900 border border-brand-border text-xs rounded-xl px-3 py-2 text-gray-200 focus:outline-none focus:border-gold-400">
+            <option value="all">All Payment Statuses</option>
+            <option value="pending">Balance Pending</option>
+            <option value="paid">Fully Paid</option>
+          </select>
+
+          <button onclick="exportDataJSON()" class="flex items-center gap-1.5 text-xs bg-brand-700 hover:bg-brand-600 text-gray-200 px-3 py-2 rounded-xl transition">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+            <span>Backup Data</span>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Client Ledger Table -->
+      <div class="bg-brand-800/60 border border-brand-border rounded-2xl overflow-hidden shadow-xl">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="bg-brand-900/80 border-b border-brand-border text-xs uppercase tracking-wider text-gold-300">
+                <th class="py-3.5 px-4 font-bold">Client & Contact</th>
+                <th class="py-3.5 px-4 font-bold">Event Details</th>
+                <th class="py-3.5 px-4 font-bold">Date & Session</th>
+                <th class="py-3.5 px-4 font-bold text-center">Guests</th>
+                <th class="py-3.5 px-4 font-bold text-right">Total (PKR)</th>
+                <th class="py-3.5 px-4 font-bold text-right">Advance Paid</th>
+                <th class="py-3.5 px-4 font-bold text-right">Balance Due</th>
+                <th class="py-3.5 px-4 font-bold text-center">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="clients-table-body" class="divide-y divide-brand-border/60">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Empty state placeholder -->
+        <div id="clients-empty-state" class="py-12 text-center text-gray-400 hidden">
+          <i data-lucide="user-x" class="w-12 h-12 mx-auto text-gray-500 mb-2"></i>
+          <p class="font-medium">No client records found matching your search.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- ============================================== -->
+  <!-- MODAL: ADD / EDIT BOOKING                      -->
+  <!-- ============================================== -->
+  <div id="booking-modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden flex items-center justify-center p-4 overflow-y-auto no-print">
+    <div class="bg-brand-800 border border-brand-border rounded-3xl max-w-xl w-full p-6 shadow-2xl relative my-8">
+      
+      <!-- Close button -->
+      <button onclick="closeBookingModal()" class="absolute top-5 right-5 text-gray-400 hover:text-white transition">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+
+      <div class="flex items-center gap-3 mb-5 border-b border-brand-border pb-3">
+        <div class="w-10 h-10 rounded-2xl bg-gold-400/20 border border-gold-400 flex items-center justify-center text-gold-400 font-bold">
+          👑
+        </div>
+        <div>
+          <h3 id="modal-title" class="text-xl font-bold text-white">Event Booking Entry</h3>
+          <p class="text-xs text-gold-300">Royal Tower - Near DHQ Muzaffargarh</p>
+        </div>
+      </div>
+
+      <form id="booking-form" onsubmit="handleSaveBooking(event)" class="space-y-4">
+        <input type="hidden" id="booking-id">
+
+        <!-- Date & Session -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-gray-300 mb-1">Event Date *</label>
+            <input type="date" id="form-date" required class="w-full bg-brand-900 border border-brand-border rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-gold-400">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-gray-300 mb-1">Session *</label>
+            <select id="form-session" required class="w-full bg-brand-900 border border-brand-border rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-gold-400">
+              <option value="Lunch">☀️ Lunch (12:00 PM - 04:00 PM)</option>
+              <option value="Dinner">🌙 Dinner (07:00 PM - 11:30 PM)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Event Type & Status -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-gray-300 mb-1">Event Type *</label>
+            <select id="form-event-type" required class="w-full bg-brand-900 border border-brand-border rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-gold-400">
+              <option value="Barat Reception">Barat Reception (بارات)</option>
+              <option value="Walima Feast">Walima Feast (ولیمہ)</option>
+              <option value="Mehndi / Sangeet">Mehndi / Sangeet (مہندی)</option>
+              <option value="Nikkah Ceremony">Nikkah Ceremony (نکاح)</option>
+              <option value="Qawwali / Musical Night">Qawwali / Musical Night</option>
+              <option value="Birthday / Anniversary">Birthday / Anniversary</option>
+              <option value="Corporate Seminar">Corporate Seminar / Meeting</option>
+              <option value="Other">Other Event</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-gray-300 mb-1">Booking Status *</label>
+            <select id="form-status" required class="w-full bg-brand-900 border border-brand-border rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-gold-400">
+              <option value="Confirmed">Confirmed Booked</option>
+              <option value="Tentative">Tentative / Hold</option>
+              <option value="Available">Slot Available (Cancel)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Client Name & WhatsApp Contact -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-gray-300 mb-1">Client Full Name *</label>
+            <input type="text" id="form-client-name" required placeholder="e.g. Malik Usman" class="w-full bg-brand-900 border border-brand-border rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-gold-400">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-gray-300 mb-1">WhatsApp Number *</label>
+            <input type="tel" id="form-client-phone" required placeholder="03001234567" class="w-full bg-brand-900 border border-brand-border rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-gold-400">
+          </div>
+        </div>
+
+        <!-- Guests Count & Rate Info -->
+        <div class="grid grid-cols-3 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-gray-300 mb-1">Guests Count *</label>
+            <input type="number" id="form-guests" required min="50" max="2500" value="350" class="w-full bg-brand-900 border border-brand-border rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-gold-400">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-gray-300 mb-1">Total Rent (PKR) *</label>
+            <input type="number" id="form-total" required oninput="calculateBalance()" placeholder="350000" class="w-full bg-brand-900 border border-brand-border rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-gold-400">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-gray-300 mb-1">Advance Paid *</label>
+            <input type="number" id="form-advance" required oninput="calculateBalance()" value="0" class="w-full bg-brand-900 border border-brand-border rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-gold-400">
+          </div>
+        </div>
+
+        <!-- Calculated Remaining Balance -->
+        <div class="bg-brand-900/80 p-3 rounded-xl border border-brand-border flex items-center justify-between">
+          <span class="text-xs text-gray-300 font-semibold">Remaining Balance Due:</span>
+          <span id="form-balance-display" class="text-base font-extrabold text-gold-400">Rs. 0</span>
+        </div>
+
+        <!-- Menu / Special Notes -->
+        <div>
+          <label class="block text-xs font-semibold text-gray-300 mb-1">Special Notes / Catering Package</label>
+          <textarea id="form-notes" rows="2" placeholder="Stage design, sound system, menu details (Biryani, Qorma, Kulcha, Sweet...)" class="w-full bg-brand-900 border border-brand-border rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-gold-400"></textarea>
+        </div>
+
+        <!-- Submit & Cancel Buttons -->
+        <div class="flex items-center justify-between pt-3 border-t border-brand-border">
+          <button type="button" id="btn-delete-booking" onclick="handleDeleteBooking()" class="text-xs text-red-400 hover:text-red-300 transition hidden">
+            Delete Booking
+          </button>
+          <div class="flex items-center gap-2 ml-auto">
+            <button type="button" onclick="closeBookingModal()" class="px-4 py-2 text-xs font-medium text-gray-300 hover:text-white rounded-xl bg-brand-700 transition">
+              Cancel
+            </button>
+            <button type="submit" class="px-5 py-2 text-xs font-bold text-brand-900 bg-gold-400 hover:bg-gold-300 rounded-xl shadow-lg transition">
+              Save Entry
+            </button>
+          </div>
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- ============================================== -->
+  <!-- MODAL: PRINTABLE RECEIPT / INVOICE VIEW         -->
+  <!-- ============================================== -->
+  <div id="receipt-modal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm hidden flex items-center justify-center p-4 overflow-y-auto">
+    <div class="max-w-xl w-full my-6 relative">
+      
+      <!-- Top Action bar outside print container -->
+      <div class="flex items-center justify-between bg-brand-800 p-3 rounded-t-2xl border border-brand-border no-print">
+        <span class="text-sm font-bold text-gold-300 flex items-center gap-1.5">
+          <i data-lucide="printer" class="w-4 h-4"></i> Client Receipt Preview
+        </span>
+        <div class="flex items-center gap-2">
+          <button onclick="window.print()" class="bg-gold-400 hover:bg-gold-300 text-brand-900 font-bold px-3 py-1.5 rounded-lg text-xs flex items-center gap-1 shadow">
+            <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+            <span>Print / Save PDF</span>
+          </button>
+          <button onclick="closeReceiptModal()" class="text-gray-400 hover:text-white p-1">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- PRINTABLE RECEIPT CARD -->
+      <div id="printable-receipt-card" class="bg-white text-gray-900 p-6 sm:p-8 rounded-b-2xl border border-gray-200 shadow-2xl print-card">
+        
+        <!-- Header -->
+        <div class="text-center border-b-2 border-dashed border-gray-300 pb-4 mb-4">
+          <div class="text-xs uppercase font-extrabold tracking-widest text-emerald-800 bg-emerald-50 inline-block px-3 py-1 rounded-full border border-emerald-300 mb-1">
+            Near DHQ Muzaffargarh
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-black text-emerald-950 tracking-tight">
+            ROYAL TOWER 👑
+          </h2>
+          <p class="text-xs text-gray-600 font-medium">
+            Annual & Monthly Event Ledger • Luxury Banquet Hall
+          </p>
+        </div>
+
+        <!-- Receipt Metadata -->
+        <div class="grid grid-cols-2 gap-2 text-xs border-b border-gray-200 pb-3 mb-4">
+          <div>
+            <span class="text-gray-500 block">Receipt No:</span>
+            <span id="rcpt-id" class="font-bold text-gray-900 font-mono">RT-2026-101</span>
+          </div>
+          <div class="text-right">
+            <span class="text-gray-500 block">Date of Issue:</span>
+            <span id="rcpt-issue-date" class="font-bold text-gray-900">Nov 22, 2026</span>
+          </div>
+        </div>
+
+        <!-- Client & Event Info -->
+        <div class="bg-gray-50 border border-gray-200 rounded-xl p-3 mb-4 space-y-2 text-xs">
+          <div class="flex justify-between">
+            <span class="text-gray-500">Client Name:</span>
+            <span id="rcpt-client-name" class="font-bold text-gray-900 text-sm">--</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-gray-500">WhatsApp / Contact:</span>
+            <span id="rcpt-client-phone" class="font-bold text-emerald-800">--</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-gray-500">Event Type:</span>
+            <span id="rcpt-event-type" class="font-bold text-gray-900">--</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-gray-500">Event Date:</span>
+            <span id="rcpt-event-date" class="font-bold text-gray-900">--</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-gray-500">Session Timing:</span>
+            <span id="rcpt-event-session" class="font-bold text-gray-900">--</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-gray-500">Total Expected Guests:</span>
+            <span id="rcpt-guests" class="font-bold text-gray-900">-- Persons</span>
+          </div>
+        </div>
+
+        <!-- Financial Summary -->
+        <div class="border-t-2 border-b-2 border-emerald-900/20 py-3 mb-4 space-y-2 text-xs">
+          <div class="flex justify-between text-sm">
+            <span class="text-gray-600 font-semibold">Total Hall Rent / Package:</span>
+            <span id="rcpt-total-amount" class="font-extrabold text-gray-900">Rs. 0</span>
+          </div>
+          <div class="flex justify-between text-sm text-emerald-700">
+            <span class="font-semibold">Advance Payment Received:</span>
+            <span id="rcpt-advance-paid" class="font-extrabold">Rs. 0</span>
+          </div>
+          <div class="flex justify-between text-base font-black border-t border-gray-300 pt-2 text-red-600">
+            <span>Remaining Balance Due:</span>
+            <span id="rcpt-balance-due">Rs. 0</span>
+          </div>
+        </div>
+
+        <!-- Notes if any -->
+        <div id="rcpt-notes-container" class="mb-4 text-xs text-gray-600 bg-emerald-50/50 p-2.5 rounded-lg border border-emerald-200/50">
+          <span class="font-bold text-emerald-900 block mb-0.5">Package Details / Notes:</span>
+          <span id="rcpt-notes-text">Stage decor, air conditioning & catering included.</span>
+        </div>
+
+        <!-- Management Signatures & Contact -->
+        <div class="border-t border-dashed border-gray-300 pt-4 mt-6">
+          <div class="text-center space-y-1">
+            <p class="text-xs font-bold text-emerald-950">
+              Engr Fiaz Hussain Warya: 03003498335
+            </p>
+            <p class="text-xs font-medium text-emerald-800">
+              Manager Ali Raza Warya: 03276555319
+            </p>
+            <p class="text-xs font-medium text-emerald-800">
+              Manager Aun Raza Warya: 03048721200
+            </p>
+            <p class="text-[10px] text-gray-500 pt-2">
+              Thank you for trusting Royal Tower Banquet & Marquee!
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#03130b] border-t border-brand-border/60 py-4 px-4 text-center text-xs text-gray-400 no-print">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="flex items-center gap-1.5 text-gold-300">
+        <span class="font-bold">Royal Tower 👑</span>
+        <span>•</span>
+        <span>Near DHQ Muzaffargarh</span>
+      </div>
+      <div>
+        <span>Management: </span>
+        <span class="text-gold-400 font-semibold">Engr Fiaz Hussain Warya (03003498335)</span>
+        <span class="mx-1">•</span>
+        <span class="text-emerald-400 font-semibold">Manager Ali Raza Warya (03276555319)</span>
+        <span class="mx-1">•</span>
+        <span class="text-emerald-400 font-semibold">Manager Aun Raza Warya (03048721200)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPT LOGIC -->
+  <script>
+    // Initial sample dataset pre-loaded with realistic bookings
+    const STORAGE_KEY = 'ROYAL_TOWER_BOOKINGS_V1';
+    
+    const initialSampleBookings = [
+      {
+        id: 'RT-101',
+        date: '2026-11-24',
+        session: 'Dinner',
+        eventType: 'Barat Reception',
+        status: 'Confirmed',
+        clientName: 'Haji Muhammad Akram',
+        clientPhone: '03007358123',
+        guests: 450,
+        totalAmount: 420000,
+        advancePaid: 150000,
+        balance: 270000,
+        notes: 'Red royal carpet, grand stage, special mutton pulao & sweet bar'
+      },
+      {
+        id: 'RT-102',
+        date: '2026-11-25',
+        session: 'Lunch',
+        eventType: 'Walima Feast',
+        status: 'Confirmed',
+        clientName: 'Dr. Tariq Mahmood',
+        clientPhone: '03017849201',
+        guests: 350,
+        totalAmount: 320000,
+        advancePaid: 320000,
+        balance: 0,
+        notes: 'Continental setup, full air conditioning & family VIP sofa seating'
+      },
+      {
+        id: 'RT-103',
+        date: '2026-11-27',
+        session: 'Dinner',
+        eventType: 'Mehndi / Sangeet',
+        status: 'Confirmed',
+        clientName: 'Chaudhry Bilal Gujjar',
+        clientPhone: '03028471922',
+        guests: 500,
+        totalAmount: 480000,
+        advancePaid: 200000,
+        balance: 280000,
+        notes: 'Marigold floral decor, dance floor setup & acoustic DJ sound system'
+      },
+      {
+        id: 'RT-104',
+        date: '2026-11-28',
+        session: 'Lunch',
+        eventType: 'Nikkah Ceremony',
+        status: 'Confirmed',
+        clientName: 'Sheikh Waqas Ahmed',
+        clientPhone: '03039182741',
+        guests: 250,
+        totalAmount: 220000,
+        advancePaid: 100000,
+        balance: 120000,
+        notes: 'Intimate spiritual arrangement, white floral stage & signature Kashmiri Chai'
+      },
+      {
+        id: 'RT-105',
+        date: '2026-11-28',
+        session: 'Dinner',
+        eventType: 'Barat Reception',
+        status: 'Confirmed',
+        clientName: 'Sardar Farooq Khan',
+        clientPhone: '03006491823',
+        guests: 600,
+        totalAmount: 550000,
+        advancePaid: 250000,
+        balance: 300000,
+        notes: 'Imperial entrance fireworks, heavy sound system & luxury bride groom couch'
+      },
+      {
+        id: 'RT-106',
+        date: '2026-11-29',
+        session: 'Dinner',
+        eventType: 'Walima Feast',
+        status: 'Tentative',
+        clientName: 'Rana Zulfiqar Ali',
+        clientPhone: '03218765432',
+        guests: 400,
+        totalAmount: 380000,
+        advancePaid: 50000,
+        balance: 330000,
+        notes: 'Hold until Monday 5 PM for token confirmation'
+      },
+      {
+        id: 'RT-107',
+        date: '2026-12-05',
+        session: 'Dinner',
+        eventType: 'Qawwali / Musical Night',
+        status: 'Confirmed',
+        clientName: 'Malik Jahangir',
+        clientPhone: '03056123456',
+        guests: 550,
+        totalAmount: 500000,
+        advancePaid: 200000,
+        balance: 300000,
+        notes: 'Stage for Rahat Fateh Ali Khan tribute performers, warm heaters setup'
+      }
+    ];
+
+    let bookings = [];
+    let currentYear = 2026;
+    let currentMonth = 11; // 1-indexed: 11 = November
+    let activeSessionFilter = 'all'; // 'all' | 'Lunch' | 'Dinner'
+
+    // Load from LocalStorage
+    function loadBookings() {
+      const stored = localStorage.getItem(STORAGE_KEY);
+      if (stored) {
+        try {
+          bookings = JSON.parse(stored);
+        } catch (e) {
+          bookings = initialSampleBookings;
+        }
+      } else {
+        bookings = initialSampleBookings;
+        saveBookings();
+      }
+    }
+
+    function saveBookings() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(bookings));
+      updateUI();
+    }
+
+    // Switch Tabs
+    function switchTab(tab) {
+      const scheduleView = document.getElementById('tab-schedule-view');
+      const clientsView = document.getElementById('tab-clients-view');
+      const schedBtn = document.getElementById('tab-schedule-btn');
+      const clientBtn = document.getElementById('tab-clients-btn');
+
+      if (tab === 'schedule') {
+        scheduleView.classList.remove('hidden');
+        clientsView.classList.add('hidden');
+        schedBtn.className = "flex items-center gap-2 px-5 py-2 rounded-xl font-bold text-sm shadow-md transition bg-gradient-to-r from-gold-400 to-gold-500 text-brand-900";
+        clientBtn.className = "flex items-center gap-2 px-5 py-2 rounded-xl font-medium text-sm transition text-gray-300 hover:text-white hover:bg-brand-700/60";
+      } else {
+        scheduleView.classList.add('hidden');
+        clientsView.classList.remove('hidden');
+        clientBtn.className = "flex items-center gap-2 px-5 py-2 rounded-xl font-bold text-sm shadow-md transition bg-gradient-to-r from-gold-400 to-gold-500 text-brand-900";
+        schedBtn.className = "flex items-center gap-2 px-5 py-2 rounded-xl font-medium text-sm transition text-gray-300 hover:text-white hover:bg-brand-700/60";
+        renderClientsTable();
+      }
+      lucide.createIcons();
+    }
+
+    // Month Navigation
+    const monthNames = [
+      "January", "February", "March", "April", "May", "June",
+      "July", "August", "September", "October", "November", "December"
+    ];
+    const monthNamesUrdu = [
+      "جنوری", "فروری", "مارچ", "اپریل", "مئی", "جون",
+      "جولائی", "اگست", "ستمبر", "اکتوبر", "نومبر", "دسمبر"
+    ];
+
+    function prevMonth() {
+      currentMonth--;
+      if (currentMonth < 1) {
+        currentMonth = 12;
+        currentYear--;
+      }
+      updateUI();
+    }
+
+    function nextMonth() {
+      currentMonth++;
+      if (currentMonth > 12) {
+        currentMonth = 1;
+        currentYear++;
+      }
+      updateUI();
+    }
+
+    function goToCurrentMonth() {
+      const now = new Date();
+      currentYear = now.getFullYear();
+      currentMonth = now.getMonth() + 1;
+      updateUI();
+    }
+
+    function setSessionFilter(session) {
+      activeSessionFilter = session;
+      const allBtn = document.getElementById('filter-all-btn');
+      const lunchBtn = document.getElementById('filter-lunch-btn');
+      const dinnerBtn = document.getElementById('filter-dinner-btn');
+
+      [allBtn, lunchBtn, dinnerBtn].forEach(b => {
+        b.className = "px-3 py-1 rounded-lg text-xs font-medium text-gray-300 hover:text-white transition";
+      });
+
+      if (session === 'all') allBtn.className = "px-3 py-1 rounded-lg text-xs font-semibold bg-gold-500 text-brand-900 transition";
+      if (session === 'Lunch') lunchBtn.className = "px-3 py-1 rounded-lg text-xs font-semibold bg-gold-500 text-brand-900 transition";
+      if (session === 'Dinner') dinnerBtn.className = "px-3 py-1 rounded-lg text-xs font-semibold bg-gold-500 text-brand-900 transition";
+
+      renderCalendar();
+    }
+
+    // Render Calendar
+    function renderCalendar() {
+      document.getElementById('current-month-display').innerText = `${monthNames[currentMonth - 1]} ${currentYear}`;
+      document.getElementById('current-month-urdu').innerText = `${monthNamesUrdu[currentMonth - 1]} ${currentYear}`;
+
+      const grid = document.getElementById('calendar-grid');
+      grid.innerHTML = '';
+
+      // First day of month & total days
+      const firstDay = new Date(currentYear, currentMonth - 1, 1).getDay(); // 0 is Sunday
+      const totalDays = new Date(currentYear, currentMonth, 0).getDate();
+
+      // Filter month bookings
+      const monthStr = `${currentYear}-${String(currentMonth).padStart(2, '0')}`;
+      const monthBookings = bookings.filter(b => b.date.startsWith(monthStr));
+
+      // Calculate Counters
+      let bookedCount = 0;
+      let totalSlots = totalDays * 2;
+      monthBookings.forEach(b => {
+        if (b.status === 'Confirmed') bookedCount++;
+      });
+      document.getElementById('stat-total-events').innerText = monthBookings.length;
+      document.getElementById('stat-booked-slots').innerText = bookedCount;
+      document.getElementById('stat-open-slots').innerText = Math.max(0, totalSlots - bookedCount);
+
+      // Blank tiles before day 1
+      for (let i = 0; i < firstDay; i++) {
+        const blank = document.createElement('div');
+        blank.className = 'hidden lg:block min-h-[110px] rounded-xl bg-brand-900/30 border border-brand-border/30 opacity-20';
+        grid.appendChild(blank);
+      }
+
+      // Render actual days
+      const today = new Date();
+      const isThisMonth = today.getFullYear() === currentYear && (today.getMonth() + 1) === currentMonth;
+
+      for (let d = 1; d <= totalDays; d++) {
+        const dateStr = `${currentYear}-${String(currentMonth).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+        const dayBookings = monthBookings.filter(b => b.date === dateStr);
+        
+        const lunchBooking = dayBookings.find(b => b.session === 'Lunch');
+        const dinnerBooking = dayBookings.find(b => b.session === 'Dinner');
+
+        const isToday = isThisMonth && today.getDate() === d;
+
+        const tile = document.createElement('div');
+        tile.className = `min-h-[125px] rounded-xl p-2.5 flex flex-col justify-between border transition duration-150 ${
+          isToday ? 'bg-brand-700/80 border-gold-400 shadow-md ring-1 ring-gold-400/50' : 'bg-brand-900/70 border-brand-border hover:border-gold-400/40'
+        }`;
+
+        // Top Date Header
+        const dayOfWeek = new Date(currentYear, currentMonth - 1, d).toLocaleDateString('en-US', { weekday: 'short' });
+        tile.innerHTML = `
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold ${isToday ? 'text-gold-300' : 'text-gray-300'}">
+              ${d} <span class="text-[10px] text-gray-400 font-normal">(${dayOfWeek})</span>
+            </span>
+            ${isToday ? '<span class="text-[9px] font-bold bg-gold-400 text-brand-900 px-1.5 py-0.2 rounded uppercase">Today</span>' : ''}
+          </div>
+          <div class="space-y-1.5 flex-1 flex flex-col justify-center">
+            <!-- Lunch Slot -->
+            ${(activeSessionFilter === 'all' || activeSessionFilter === 'Lunch') ? `
+              <div onclick="handleClickSlot('${dateStr}', 'Lunch')" class="cursor-pointer group flex items-center justify-between p-1.5 rounded-lg border text-xs transition ${
+                lunchBooking 
+                  ? lunchBooking.status === 'Confirmed' 
+                    ? 'bg-red-500/15 border-red-500/50 hover:bg-red-500/25 text-red-200' 
+                    : 'bg-amber-500/15 border-amber-500/50 hover:bg-amber-500/25 text-amber-200'
+                  : 'bg-emerald-500/10 border-emerald-500/30 hover:bg-emerald-500/20 text-emerald-300'
+              }">
+                <div class="flex items-center gap-1 truncate">
+                  <span class="text-[11px]">☀️</span>
+                  <span class="font-semibold truncate">${lunchBooking ? lunchBooking.clientName : 'Lunch (Free)'}</span>
+                </div>
+                <span class="text-[9px] uppercase font-bold opacity-80">${lunchBooking ? lunchBooking.eventType.split(' ')[0] : 'Open'}</span>
+              </div>
+            ` : ''}
+
+            <!-- Dinner Slot -->
+            ${(activeSessionFilter === 'all' || activeSessionFilter === 'Dinner') ? `
+              <div onclick="handleClickSlot('${dateStr}', 'Dinner')" class="cursor-pointer group flex items-center justify-between p-1.5 rounded-lg border text-xs transition ${
+                dinnerBooking 
+                  ? dinnerBooking.status === 'Confirmed' 
+                    ? 'bg-red-500/15 border-red-500/50 hover:bg-red-500/25 text-red-200' 
+                    : 'bg-amber-500/15 border-amber-500/50 hover:bg-amber-500/25 text-amber-200'
+                  : 'bg-emerald-500/10 border-emerald-500/30 hover:bg-emerald-500/20 text-emerald-300'
+              }">
+                <div class="flex items-center gap-1 truncate">
+                  <span class="text-[11px]">🌙</span>
+                  <span class="font-semibold truncate">${dinnerBooking ? dinnerBooking.clientName : 'Dinner (Free)'}</span>
+                </div>
+                <span class="text-[9px] uppercase font-bold opacity-80">${dinnerBooking ? dinnerBooking.eventType.split(' ')[0] : 'Open'}</span>
+              </div>
+            ` : ''}
+          </div>
+        `;
+        grid.appendChild(tile);
+      }
+    }
+
+    // Click Slot on calendar
+    function handleClickSlot(dateStr, session) {
+      const existing = bookings.find(b => b.date === dateStr && b.session === session);
+      if (existing) {
+        openBookingModal(existing);
+      } else {
+        openBookingModal({
+          date: dateStr,
+          session: session,
+          status: 'Confirmed',
+          eventType: 'Barat Reception',
+          guests: 350,
+          totalAmount: 350000,
+          advancePaid: 100000
+        });
+      }
+    }
+
+    // Render Clients & Receipts Table
+    function renderClientsTable() {
+      const tbody = document.getElementById('clients-table-body');
+      const emptyState = document.getElementById('clients-empty-state');
+      const query = (document.getElementById('client-search-input')?.value || '').toLowerCase().trim();
+      const statusFilter = document.getElementById('client-status-filter')?.value || 'all';
+
+      tbody.innerHTML = '';
+
+      let filtered = [...bookings].sort((a, b) => new Date(b.date) - new Date(a.date));
+
+      if (query) {
+        filtered = filtered.filter(b => 
+          (b.clientName && b.clientName.toLowerCase().includes(query)) ||
+          (b.clientPhone && b.clientPhone.includes(query)) ||
+          (b.eventType && b.eventType.toLowerCase().includes(query)) ||
+          (b.id && b.id.toLowerCase().includes(query))
+        );
+      }
+
+      if (statusFilter === 'pending') {
+        filtered = filtered.filter(b => (b.balance || 0) > 0);
+      } else if (statusFilter === 'paid') {
+        filtered = filtered.filter(b => (b.balance || 0) === 0);
+      }
+
+      if (filtered.length === 0) {
+        emptyState.classList.remove('hidden');
+        return;
+      }
+      emptyState.classList.add('hidden');
+
+      filtered.forEach(b => {
+        const tr = document.createElement('tr');
+        tr.className = "hover:bg-brand-700/30 transition duration-150";
+
+        const bal = b.balance || (b.totalAmount - b.advancePaid);
+        const hasBal = bal > 0;
+
+        tr.innerHTML = `
+          <td class="py-3 px-4">
+            <div class="font-bold text-white">${b.clientName || 'N/A'}</div>
+            <a href="tel:${b.clientPhone}" class="text-xs text-gold-300 hover:underline flex items-center gap-1 mt-0.5">
+              <span>📞 ${b.clientPhone || 'N/A'}</span>
+            </a>
+          </td>
+          <td class="py-3 px-4">
+            <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-brand-900 border border-brand-border text-emerald-300">
+              ${b.eventType}
+            </span>
+          </td>
+          <td class="py-3 px-4">
+            <div class="text-xs font-bold text-gray-200">${b.date}</div>
+            <span class="text-[11px] text-gray-400 font-medium">
+              ${b.session === 'Lunch' ? '☀️ Lunch' : '🌙 Dinner'}
+            </span>
+          </td>
+          <td class="py-3 px-4 text-center font-semibold text-gray-300">
+            ${b.guests}
+          </td>
+          <td class="py-3 px-4 text-right font-bold text-white">
+            Rs. ${(b.totalAmount || 0).toLocaleString()}
+          </td>
+          <td class="py-3 px-4 text-right font-bold text-emerald-400">
+            Rs. ${(b.advancePaid || 0).toLocaleString()}
+          </td>
+          <td class="py-3 px-4 text-right font-bold ${hasBal ? 'text-red-400' : 'text-emerald-400'}">
+            Rs. ${bal.toLocaleString()}
+            ${hasBal ? '<span class="block text-[9px] uppercase font-bold text-red-500">Pending</span>' : '<span class="block text-[9px] uppercase font-bold text-emerald-500">Cleared</span>'}
+          </td>
+          <td class="py-3 px-4 text-center">
+            <div class="flex items-center justify-center gap-1.5">
+              <!-- WhatsApp Direct Receipt -->
+              <button onclick="sendWhatsAppReceipt('${b.id}')" title="Send Direct WhatsApp Receipt" class="p-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white shadow transition">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+              </button>
+              <!-- Print Receipt -->
+              <button onclick="viewPrintReceipt('${b.id}')" title="View & Print Official Receipt" class="p-1.5 rounded-lg bg-brand-700 hover:bg-brand-600 text-gold-300 shadow transition">
+                <i data-lucide="printer" class="w-4 h-4"></i>
+              </button>
+              <!-- Edit -->
+              <button onclick="editBookingById('${b.id}')" title="Edit Booking" class="p-1.5 rounded-lg bg-brand-700 hover:bg-brand-600 text-gray-300 hover:text-white shadow transition">
+                <i data-lucide="edit-3" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      lucide.createIcons();
+    }
+
+    // Modal Operations
+    function openBookingModal(data = null) {
+      const modal = document.getElementById('booking-modal');
+      const deleteBtn = document.getElementById('btn-delete-booking');
+      
+      document.getElementById('booking-form').reset();
+
+      if (data && data.id) {
+        document.getElementById('modal-title').innerText = 'Edit Event Booking';
+        document.getElementById('booking-id').value = data.id;
+        document.getElementById('form-date').value = data.date;
+        document.getElementById('form-session').value = data.session;
+        document.getElementById('form-event-type').value = data.eventType;
+        document.getElementById('form-status').value = data.status;
+        document.getElementById('form-client-name').value = data.clientName || '';
+        document.getElementById('form-client-phone').value = data.clientPhone || '';
+        document.getElementById('form-guests').value = data.guests || 350;
+        document.getElementById('form-total').value = data.totalAmount || 0;
+        document.getElementById('form-advance').value = data.advancePaid || 0;
+        document.getElementById('form-notes').value = data.notes || '';
+        deleteBtn.classList.remove('hidden');
+      } else {
+        document.getElementById('modal-title').innerText = 'New Event Booking Entry';
+        document.getElementById('booking-id').value = '';
+        document.getElementById('form-date').value = data?.date || new Date().toISOString().split('T')[0];
+        document.getElementById('form-session').value = data?.session || 'Dinner';
+        document.getElementById('form-event-type').value = data?.eventType || 'Barat Reception';
+        document.getElementById('form-status').value = data?.status || 'Confirmed';
+        document.getElementById('form-guests').value = data?.guests || 350;
+        document.getElementById('form-total').value = data?.totalAmount || 350000;
+        document.getElementById('form-advance').value = data?.advancePaid || 100000;
+        deleteBtn.classList.add('hidden');
+      }
+
+      calculateBalance();
+      modal.classList.remove('hidden');
+      lucide.createIcons();
+    }
+
+    function closeBookingModal() {
+      document.getElementById('booking-modal').classList.add('hidden');
+    }
+
+    function calculateBalance() {
+      const total = parseFloat(document.getElementById('form-total').value) || 0;
+      const advance = parseFloat(document.getElementById('form-advance').value) || 0;
+      const balance = Math.max(0, total - advance);
+      document.getElementById('form-balance-display').innerText = `Rs. ${balance.toLocaleString()}`;
+    }
+
+    function handleSaveBooking(e) {
+      e.preventDefault();
+      const id = document.getElementById('booking-id').value;
+      const totalAmount = parseFloat(document.getElementById('form-total').value) || 0;
+      const advancePaid = parseFloat(document.getElementById('form-advance').value) || 0;
+      const balance = Math.max(0, totalAmount - advancePaid);
+
+      const bookingData = {
+        id: id || ('RT-' + Math.floor(100 + Math.random() * 900)),
+        date: document.getElementById('form-date').value,
+        session: document.getElementById('form-session').value,
+        eventType: document.getElementById('form-event-type').value,
+        status: document.getElementById('form-status').value,
+        clientName: document.getElementById('form-client-name').value.trim(),
+        clientPhone: document.getElementById('form-client-phone').value.trim(),
+        guests: parseInt(document.getElementById('form-guests').value) || 350,
+        totalAmount: totalAmount,
+        advancePaid: advancePaid,
+        balance: balance,
+        notes: document.getElementById('form-notes').value.trim()
+      };
+
+      if (id) {
+        const index = bookings.findIndex(b => b.id === id);
+        if (index !== -1) bookings[index] = bookingData;
+      } else {
+        bookings.push(bookingData);
+      }
+
+      saveBookings();
+      closeBookingModal();
+    }
+
+    function editBookingById(id) {
+      const b = bookings.find(x => x.id === id);
+      if (b) openBookingModal(b);
+    }
+
+    function handleDeleteBooking() {
+      const id = document.getElementById('booking-id').value;
+      if (id && confirm('Are you sure you want to remove this booking?')) {
+        bookings = bookings.filter(b => b.id !== id);
+        saveBookings();
+        closeBookingModal();
+      }
+    }
+
+    // Direct WhatsApp Receipt Sender
+    function sendWhatsAppReceipt(id) {
+      const b = bookings.find(x => x.id === id);
+      if (!b) return;
+
+      const phone = b.clientPhone.replace(/\D/g, '');
+      const formattedPhone = phone.startsWith('0') ? '92' + phone.substring(1) : phone;
+
+      const text = `*🏛️ ROYAL TOWER 👑*
+📍 *Near DHQ Muzaffargarh*
+━━━━━━━━━━━━━━━━━━━━
+*BOOKING CONFIRMATION & RECEIPT*
+━━━━━━━━━━━━━━━━━━━━
+🧾 *Receipt ID:* ${b.id}
+👤 *Client Name:* ${b.clientName}
+🎉 *Event:* ${b.eventType}
+📅 *Event Date:* ${b.date}
+⏰ *Session:* ${b.session === 'Lunch' ? '☀️ Lunch (12:00 PM - 04:00 PM)' : '🌙 Dinner (07:00 PM - 11:30 PM)'}
+👥 *Total Guests:* ${b.guests} Persons
+
+💰 *Total Agreed Amount:* Rs. ${b.totalAmount.toLocaleString()}
+✅ *Advance Paid:* Rs. ${b.advancePaid.toLocaleString()}
+⏳ *Remaining Balance:* Rs. ${b.balance.toLocaleString()}
+${b.notes ? `📝 *Special Notes:* ${b.notes}\n` : ''}
+━━━━━━━━━━━━━━━━━━━━
+📞 *Management Contacts:*
+• *Engr Fiaz Hussain Warya:* 03003498335
+• *Manager Ali Raza Warya:* 03276555319
+• *Manager Aun Raza Warya:* 03048721200
+━━━━━━━━━━━━━━━━━━━━
+_Thank you for choosing Royal Tower Banquet Hall!_`;
+
+      const encoded = encodeURIComponent(text);
+      const url = `https://wa.me/${formattedPhone}?text=${encoded}`;
+      window.open(url, '_blank');
+    }
+
+    // View & Print Receipt Modal
+    function viewPrintReceipt(id) {
+      const b = bookings.find(x => x.id === id);
+      if (!b) return;
+
+      document.getElementById('rcpt-id').innerText = b.id;
+      document.getElementById('rcpt-issue-date').innerText = new Date().toLocaleDateString('en-US', {
+        year: 'numeric', month: 'short', day: 'numeric'
+      });
+      document.getElementById('rcpt-client-name').innerText = b.clientName;
+      document.getElementById('rcpt-client-phone').innerText = b.clientPhone;
+      document.getElementById('rcpt-event-type').innerText = b.eventType;
+      document.getElementById('rcpt-event-date').innerText = b.date;
+      document.getElementById('rcpt-event-session').innerText = b.session === 'Lunch' ? 'Lunch (12:00 PM - 04:00 PM)' : 'Dinner (07:00 PM - 11:30 PM)';
+      document.getElementById('rcpt-guests').innerText = `${b.guests} Persons`;
+
+      document.getElementById('rcpt-total-amount').innerText = `Rs. ${(b.totalAmount || 0).toLocaleString()}`;
+      document.getElementById('rcpt-advance-paid').innerText = `Rs. ${(b.advancePaid || 0).toLocaleString()}`;
+      document.getElementById('rcpt-balance-due').innerText = `Rs. ${(b.balance || 0).toLocaleString()}`;
+
+      if (b.notes) {
+        document.getElementById('rcpt-notes-container').classList.remove('hidden');
+        document.getElementById('rcpt-notes-text').innerText = b.notes;
+      } else {
+        document.getElementById('rcpt-notes-container').classList.add('hidden');
+      }
+
+      document.getElementById('receipt-modal').classList.remove('hidden');
+      lucide.createIcons();
+    }
+
+    function closeReceiptModal() {
+      document.getElementById('receipt-modal').classList.add('hidden');
+    }
+
+    // Export Data
+    function exportDataJSON() {
+      const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(bookings, null, 2));
+      const downloadAnchor = document.createElement('a');
+      downloadAnchor.setAttribute("href", dataStr);
+      downloadAnchor.setAttribute("download", `Royal_Tower_Bookings_${new Date().toISOString().split('T')[0]}.json`);
+      document.body.appendChild(downloadAnchor);
+      downloadAnchor.click();
+      downloadAnchor.remove();
+    }
+
+    function updateUI() {
+      renderCalendar();
+      renderClientsTable();
+      lucide.createIcons();
+    }
+
+    // Initialize App on load
+    window.addEventListener('DOMContentLoaded', () => {
+      loadBookings();
+      updateUI();
+    });
+  </script>
+</body>
+</html>
